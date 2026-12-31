@@ -43,3 +43,7 @@ Categorical field values and in-dialogue markers are Chinese-language strings. T
 ## Evaluation
 
 CallBench uses a **turn-level, fixed-context offline protocol**: the preceding history is taken directly from the benchmark, isolating the current turn's decision from error accumulation. Since preset timing allows multiple acceptable responses, there is no single gold action; a rubric-based LLM judge (**Qwen3.7-Max**) scores each applicable dimension as **0 / 0.5 / 1** (severe / minor / no issue) across seven dimensions — **Semantic Understanding, Context Use, Active Guidance, Response Quality, Preset Compliance, Dialogue Rhythm, Safety**. Active Guidance and Preset Compliance do not apply to no-preset cases; Safety is scored only 0 or 1, and any constraint violation yields 0. The overall turn score is likewise 0 / 0.5 / 1. Full rubric: [`evaluation_rubric_en.md`](evaluation_rubric_en.md) / [`evaluation_rubric_cn.md`](evaluation_rubric_cn.md).
+
+## License
+
+The dataset and documentation in this repository are released under the [Creative Commons Attribution 4.0 International License](LICENSE) (CC BY 4.0). You are free to share and adapt the material for any purpose, provided you give appropriate credit to CallBench, link to the license, and indicate if changes were made.
